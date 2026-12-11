@@ -1,6 +1,6 @@
-# Xenon Panther — Pixel Forge
+# xenon panther — pixel forge
 
-A 16×16 pixel art editor: pencil, eraser, flood fill, color picker, 24-color palette and one-click PNG export. Works with mouse and touch.
+a 16×16 pixel art editor: pencil, eraser, flood fill, color picker, 24-color palette and one-click png export. works with mouse and touch.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A 16×16 pixel art editor: pencil, eraser, flood fill, color picker, 24-color pa
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/xenon-panther/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/xenon-panther/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,17 +22,17 @@ A 16×16 pixel art editor: pencil, eraser, flood fill, color picker, 24-color pa
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
 - 16×16 pixel canvas
-- Pencil, eraser, flood fill and eyedropper
+- pencil, eraser, flood fill and eyedropper
 - 24-color curated palette
-- Bresenham line drawing
-- Grid toggle and clear
-- PNG export at native resolution
-- English/German interface
+- bresenham line drawing
+- grid toggle and clear
+- png export at native resolution
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/xenon-panther.git
@@ -41,27 +41,27 @@ cd xenon-panther
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Xenon Panther — Pixel Forge
+### xenon panther — pixel forge
 
-Ein 16×16 Pixel-Art-Editor: Stift, Radierer, Füllwerkzeug, Pipette, 24-Farben-Palette und PNG-Export per Klick. Funktioniert mit Maus und Touch.
+ein 16×16 pixel-art-editor: stift, radierer, füllwerkzeug, pipette, 24-farben-palette und png-export per klick. funktioniert mit maus und touch.
 
-### Funktionen
+### funktionen
 
-- 16×16 Pixel-Leinwand
-- Stift, Radierer, Füllen und Pipette
-- 24 Farben kuratierte Palette
-- Bresenham-Linienzeichnung
-- Gitter-Umschalter und Leeren
-- PNG-Export in nativer Auflösung
-- Englische/deutsche Oberfläche
+- 16×16 pixel-leinwand
+- stift, radierer, füllen und pipette
+- 24 farben kuratierte palette
+- bresenham-linienzeichnung
+- gitter-umschalter und leeren
+- png-export in nativer auflösung
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/xenon-panther.git
@@ -69,18 +69,14 @@ cd xenon-panther
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
