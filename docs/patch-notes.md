@@ -53,3 +53,4 @@
 - patch 4 — xenon panther — pixel forge
 - patch 5 — xenon panther — pixel forge
 - patch 6 — xenon panther — pixel forge
+- patch 7 — xenon panther — pixel forge
