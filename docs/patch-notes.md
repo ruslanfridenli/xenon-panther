@@ -145,3 +145,4 @@
 - patch 42 — xenon panther — pixel forge
 - patch 43 — xenon panther — pixel forge
 - patch 44 — xenon panther — pixel forge
+- patch 45 — xenon panther — pixel forge
