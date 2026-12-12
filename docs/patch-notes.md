@@ -174,3 +174,4 @@
 - patch 76 — xenon panther — pixel forge
 - patch 77 — xenon panther — pixel forge
 - patch 78 — xenon panther — pixel forge
+- patch 79 — xenon panther — pixel forge
