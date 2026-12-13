@@ -427,3 +427,4 @@
 - patch 103 — xenon panther — pixel forge
 - patch 104 — xenon panther — pixel forge
 - patch 105 — xenon panther — pixel forge
+- patch 106 — xenon panther — pixel forge
