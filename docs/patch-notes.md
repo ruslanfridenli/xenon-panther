@@ -370,3 +370,4 @@
 - patch 34 — xenon panther — pixel forge
 - patch 35 — xenon panther — pixel forge
 - patch 36 — xenon panther — pixel forge
+- patch 37 — xenon panther — pixel forge
